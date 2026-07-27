@@ -1,0 +1,55 @@
+<%- include('partials/head') %>
+
+<%- include('partials/nav') %>
+
+<!-- ===== SECTION ACCUEIL ===== -->
+<section id="accueil">
+  <div class="accueil-container">
+
+    <div class="texte-accueil">
+      <p class="salutation">
+        <i class="fas fa-hand-wave"></i> Bonjour, je suis
+      </p>
+      <h1><span><%= site.name %></span></h1>
+      <h2>
+        Je suis
+        <span class="metier-text">
+          <i class="fas fa-code"></i> Codeur
+        </span>
+      </h2>
+      <p class="description"><%= site.description %></p>
+      <div class="btn-group">
+        <a href="/contact" class="btn">
+          <i class="fas fa-paper-plane"></i> Me contacter
+        </a>
+        <a href="/portfolio" class="btn btn-outline">
+          <i class="fas fa-code"></i> Voir mes projets
+        </a>
+      </div>
+      <div class="social-links">
+        <% socialLinks.forEach(function(social) { %>
+          <a href="<%= social.url %>"><i class="fab <%= social.icon %>"></i></a>
+        <% }); %>
+      </div>
+    </div>
+
+    <div class="photo-container">
+      <img src="<%= site.photo %>" alt="<%= site.name %>" class="photo-profil">
+      <div class="photo-badge">
+        <i class="fas fa-rocket"></i> <%= site.badge %>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="bg-svg">
+    <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="600" cy="350" r="250" fill="rgba(255, 215, 0, 0.05)"/>
+      <circle cx="650" cy="300" r="180" fill="rgba(255, 215, 0, 0.03)"/>
+      <circle cx="550" cy="400" r="120" fill="rgba(255, 215, 0, 0.04)"/>
+      <rect x="500" y="200" width="300" height="300" rx="50" fill="rgba(247, 151, 30, 0.03)" transform="rotate(30, 650, 350)"/>
+    </svg>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

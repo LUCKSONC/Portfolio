@@ -1,0 +1,34 @@
+<%- include('partials/head') %>
+
+<%- include('partials/nav') %>
+
+<!-- ===== SECTION SERVICES ===== -->
+<section id="services">
+  <div class="services-header">
+    <span class="sous-titre">Ce que je fais</span>
+    <h2>Mes <span>Services</span></h2>
+    <p class="services-desc">
+      Des solutions sur mesure pour donner vie à vos projets numériques
+    </p>
+  </div>
+
+  <div class="services-grid">
+
+    <% services.forEach(function(service, index) { %>
+      <div class="service-card" style="animation-delay: <%= (index + 1) * 0.1 %>s;">
+        <div class="service-icon"><i class="fas <%= service.icon %>"></i></div>
+        <h3><%= service.title %></h3>
+        <p><%= service.description %></p>
+        <ul class="service-list">
+          <% service.features.forEach(function(feature) { %>
+            <li><i class="fas fa-check-circle"></i> <%= feature %></li>
+          <% }); %>
+        </ul>
+        <a href="/contact" class="service-btn">En savoir plus</a>
+      </div>
+    <% }); %>
+
+  </div>
+</section>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,32 @@
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-info">
+      <span class="footer-logo"><%= site.name %></span>
+      <p><%= site.description %></p>
+    </div>
+    <div class="footer-links">
+      <h4>Liens rapides</h4>
+      <% navLinks.forEach(function(link) { %>
+        <a href="<%= link.url %>"><%= link.name %></a>
+      <% }); %>
+    </div>
+    <div class="footer-social">
+      <h4>Suivez-moi</h4>
+      <div class="footer-social-icons">
+        <% socialLinks.forEach(function(social) { %>
+          <a href="<%= social.url %>"><i class="fab <%= social.icon %>"></i></a>
+        <% }); %>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <%= site.year %> <%= site.name %> - Tous droits réservés</p>
+  </div>
+</footer>
+
+<!-- ===== SCRIPT JS ===== -->
+<script src="/js/script.js"></script>
+
+</body>
+</html>

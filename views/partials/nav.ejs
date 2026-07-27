@@ -1,0 +1,26 @@
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <div class="logo-container">
+    <div class="cap">
+      <div class="cap-square"></div>
+      <div class="cap-base"></div>
+      <div class="tassel"></div>
+      <div class="pompon"></div>
+    </div>
+    <span class="logo"><%= site.name %></span>
+  </div>
+
+  <!-- Menu Hamburger -->
+  <button class="menu-toggle" aria-label="Menu">
+    <i class="fas fa-bars"></i>
+    <i class="fas fa-times"></i>
+  </button>
+
+  <div class="nav-links">
+    <% navLinks.forEach(function(link) { %>
+      <a href="<%= link.url %>" <%= (currentPage === link.url) ? 'class="active"' : '' %>>
+        <%= link.name %>
+      </a>
+    <% }); %>
+  </div>
+</nav>
